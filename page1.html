@@ -1,0 +1,97 @@
+<nav class="navbar">
+  <div class="logo">☕ Le Petit Café</div>
+  <ul class="liens">
+    <li><a href="#">Accueil</a></li>
+    <li><a href="#">Produits</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+<main class="cartes">
+  <article class="carte">
+    <span class="badge">Nouveau</span>
+    <img src="produit.jpg" alt="Espresso">
+    <h3>Espresso</h3>
+    <p>Intense et corsé.</p>
+    <a class="btn" href="#">Commander</a>
+  </article>
+  <article class="carte">
+    <img src="produit.jpg" alt="Cappuccino">
+    <h3>Cappuccino</h3>
+    <p>Crémeux et doux.</p>
+    <a class="btn" href="#">Commander</a>
+  </article>
+  <article class="carte">
+    <img src="produit.jpg" alt="Latte">
+    <h3>Latte</h3>
+    <p>Léger et lacté.</p>
+    <a class="btn" href="#">Commander</a>
+  </article>
+</main>
+
+
+<style>
+  * { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f0eb;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #3e2723;
+  color: white;
+}
+.logo { font-weight: bold; }
+.liens {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.liens a { color: white; text-decoration: none; }
+.cartes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px;
+}
+.carte {
+  position: relative;
+  width: 220px;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.carte img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 10px;
+  background: crimson;
+  color: white;
+  border-radius: 12px;
+  font-size: 12px;
+}
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #6f4e37;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+}
+.btn:hover { background: #3e2723; }
+</style>
